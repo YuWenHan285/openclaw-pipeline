@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data (too large for git)
+data/corpus/
+data/cases/
+data/runs/
+data/verifiers/
+data/bench_*/
+*.jsonl.gz
+*.tar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage

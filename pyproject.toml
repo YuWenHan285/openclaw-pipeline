@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openclaw-pipeline"
+version = "0.1.0"
+description = "Multi-stage data cleaning pipeline for converting raw OpenClaw API logs into verifiable agent benchmark tasks"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "YuWenHan285", email = "yuwenhan2003@outlook.com" },
+]
+keywords = ["benchmark", "agent", "evaluation", "data-cleaning", "openclaw"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "httpx>=0.27",
+    "pyyaml>=6",
+    "python-dotenv>=1",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2", "numpy>=1.26", "matplotlib>=3.8"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
